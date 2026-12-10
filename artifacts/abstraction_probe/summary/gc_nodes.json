@@ -1,0 +1,513 @@
+{
+  "rows": 5076256,
+  "episodes": 11368,
+  "mean_episode_len": 446.5390570021112,
+  "vocab": {
+    "achievement": {
+      "nodes": 22,
+      "events_per_episode": 116.4731703026038,
+      "distinct_nodes_per_episode": 18.639602392681212,
+      "gap_between_events": {
+        "p50": 2.0,
+        "p90": 8.0,
+        "p99": 25.0,
+        "mean": 3.785695890011608
+      },
+      "first_time_events_per_episode": 18.639602392681212,
+      "gap_between_first_time_events": {
+        "p50": 6.0,
+        "p90": 36.0,
+        "p99": 128.0,
+        "mean": 14.743108615115977
+      }
+    },
+    "gc_coarse": {
+      "nodes": 27,
+      "events_per_episode": 147.20355383532723,
+      "distinct_nodes_per_episode": 22.534306826178746,
+      "gap_between_events": {
+        "p50": 2.0,
+        "p90": 6.0,
+        "p99": 19.0,
+        "mean": 3.28334793628326
+      },
+      "first_time_events_per_episode": 22.534306826178746,
+      "gap_between_first_time_events": {
+        "p50": 3.0,
+        "p90": 33.0,
+        "p99": 120.0,
+        "mean": 12.934770646196966
+      }
+    },
+    "gc_fine": {
+      "nodes": 75,
+      "events_per_episode": 185.43710415200562,
+      "distinct_nodes_per_episode": 37.90675580577059,
+      "gap_between_events": {
+        "p50": 2.0,
+        "p90": 5.0,
+        "p99": 16.0,
+        "mean": 2.584718631975638
+      },
+      "first_time_events_per_episode": 37.90675580577059,
+      "gap_between_first_time_events": {
+        "p50": 3.0,
+        "p90": 21.0,
+        "p99": 98.0,
+        "mean": 9.358965915479043
+      }
+    }
+  },
+  "predicates": [
+    {
+      "name": "inv/wood>=1",
+      "state_share": 0.7258853769392245,
+      "episode_share": 0.9999120337790288,
+      "median_first_step": 9.0
+    },
+    {
+      "name": "inv/stone>=1",
+      "state_share": 0.8681583434720392,
+      "episode_share": 0.9974489795918368,
+      "median_first_step": 34.0
+    },
+    {
+      "name": "inv/coal>=1",
+      "state_share": 0.634703411333077,
+      "episode_share": 0.9575123152709359,
+      "median_first_step": 80.0
+    },
+    {
+      "name": "inv/iron>=1",
+      "state_share": 0.44675485239515106,
+      "episode_share": 0.9076354679802956,
+      "median_first_step": 122.0
+    },
+    {
+      "name": "inv/diamond>=1",
+      "state_share": 0.0023903443797948726,
+      "episode_share": 0.004134412385643913,
+      "median_first_step": 307.0
+    },
+    {
+      "name": "inv/sapling>=1",
+      "state_share": 0.12491351893994314,
+      "episode_share": 0.9895320197044335,
+      "median_first_step": 7.0
+    },
+    {
+      "name": "tool/wood_pickaxe",
+      "state_share": 0.9382032742241526,
+      "episode_share": 0.9985045742434905,
+      "median_first_step": 25.0
+    },
+    {
+      "name": "tool/stone_pickaxe",
+      "state_share": 0.7883089426537984,
+      "episode_share": 0.9708831808585503,
+      "median_first_step": 84.0
+    },
+    {
+      "name": "tool/iron_pickaxe",
+      "state_share": 0.3730434398895564,
+      "episode_share": 0.6950211118930331,
+      "median_first_step": 244.0
+    },
+    {
+      "name": "tool/wood_sword",
+      "state_share": 0.9184428444901124,
+      "episode_share": 0.977304714989444,
+      "median_first_step": 26.0
+    },
+    {
+      "name": "tool/stone_sword",
+      "state_share": 0.7933937925904446,
+      "episode_share": 0.9798557353976073,
+      "median_first_step": 85.0
+    },
+    {
+      "name": "tool/iron_sword",
+      "state_share": 0.4694213609400314,
+      "episode_share": 0.6962526389866291,
+      "median_first_step": 171.0
+    },
+    {
+      "name": "adj/zombie",
+      "state_share": 0.06882592209691553,
+      "episode_share": 0.99463406052076,
+      "median_first_step": 140.0
+    },
+    {
+      "name": "adj/cow",
+      "state_share": 0.02688063801352808,
+      "episode_share": 0.9885643912737508,
+      "median_first_step": 61.0
+    },
+    {
+      "name": "adj/skeleton",
+      "state_share": 0.012059478481778697,
+      "episode_share": 0.9206544686840253,
+      "median_first_step": 134.0
+    },
+    {
+      "name": "adj/arrow",
+      "state_share": 0.01476757673371871,
+      "episode_share": 0.8780788177339901,
+      "median_first_step": 136.0
+    },
+    {
+      "name": "adj/water",
+      "state_share": 0.15233195488958792,
+      "episode_share": 0.9591836734693877,
+      "median_first_step": 66.0
+    },
+    {
+      "name": "adj/tree",
+      "state_share": 0.12442299994326528,
+      "episode_share": 0.9999120337790288,
+      "median_first_step": 5.0
+    },
+    {
+      "name": "adj/stone",
+      "state_share": 0.3022186036322833,
+      "episode_share": 0.999384236453202,
+      "median_first_step": 32.0
+    },
+    {
+      "name": "adj/coal",
+      "state_share": 0.016999733661974496,
+      "episode_share": 0.9660450387051372,
+      "median_first_step": 77.0
+    },
+    {
+      "name": "adj/iron",
+      "state_share": 0.01333600984662712,
+      "episode_share": 0.9424700914848698,
+      "median_first_step": 109.0
+    },
+    {
+      "name": "adj/diamond",
+      "state_share": 0.001482982733731317,
+      "episode_share": 0.1592188599577762,
+      "median_first_step": 189.0
+    },
+    {
+      "name": "adj/lava",
+      "state_share": 0.00809671537448072,
+      "episode_share": 0.5623680506685432,
+      "median_first_step": 162.0
+    },
+    {
+      "name": "adj/crafting_table",
+      "state_share": 0.04416759123259347,
+      "episode_share": 0.9988564391273751,
+      "median_first_step": 24.0
+    },
+    {
+      "name": "adj/furnace",
+      "state_share": 0.07098794859833704,
+      "episode_share": 0.9961294862772695,
+      "median_first_step": 37.0
+    },
+    {
+      "name": "adj/plant",
+      "state_share": 0.007574480089262638,
+      "episode_share": 0.9857494722026742,
+      "median_first_step": 8.0
+    },
+    {
+      "name": "adj/ripe_plant",
+      "state_share": 5.8310691974557626e-05,
+      "episode_share": 0.009060520760028149,
+      "median_first_step": 772.0
+    },
+    {
+      "name": "inv/wood>=2",
+      "state_share": 0.4821015724975257,
+      "episode_share": 0.9995601688951443,
+      "median_first_step": 14.0
+    },
+    {
+      "name": "inv/wood>=3",
+      "state_share": 0.27922153650249315,
+      "episode_share": 0.9988564391273751,
+      "median_first_step": 18.0
+    },
+    {
+      "name": "inv/wood>=4",
+      "state_share": 0.13622027730673947,
+      "episode_share": 0.9973610133708656,
+      "median_first_step": 23.0
+    },
+    {
+      "name": "inv/wood>=5",
+      "state_share": 0.060408891907736725,
+      "episode_share": 0.6182266009852216,
+      "median_first_step": 193.0
+    },
+    {
+      "name": "inv/wood>=6",
+      "state_share": 0.027348108527229516,
+      "episode_share": 0.2574771287825475,
+      "median_first_step": 293.0
+    },
+    {
+      "name": "inv/wood>=7",
+      "state_share": 0.011542562077247484,
+      "episode_share": 0.10916608022519353,
+      "median_first_step": 322.0
+    },
+    {
+      "name": "inv/wood>=8",
+      "state_share": 0.004712922279727421,
+      "episode_share": 0.044422941590429275,
+      "median_first_step": 346.0
+    },
+    {
+      "name": "inv/wood>=9",
+      "state_share": 0.002098199933179099,
+      "episode_share": 0.02040816326530612,
+      "median_first_step": 323.0
+    },
+    {
+      "name": "inv/stone>=2",
+      "state_share": 0.8186811303448841,
+      "episode_share": 0.9932266009852216,
+      "median_first_step": 55.0
+    },
+    {
+      "name": "inv/stone>=3",
+      "state_share": 0.7634163840436732,
+      "episode_share": 0.9889162561576355,
+      "median_first_step": 70.0
+    },
+    {
+      "name": "inv/stone>=4",
+      "state_share": 0.7034538841224713,
+      "episode_share": 0.9831984517945109,
+      "median_first_step": 94.0
+    },
+    {
+      "name": "inv/stone>=5",
+      "state_share": 0.6404086003542768,
+      "episode_share": 0.9772167487684729,
+      "median_first_step": 108.0
+    },
+    {
+      "name": "inv/stone>=6",
+      "state_share": 0.5671553995700769,
+      "episode_share": 0.9691238564391274,
+      "median_first_step": 119.0
+    },
+    {
+      "name": "inv/stone>=7",
+      "state_share": 0.4728620857576923,
+      "episode_share": 0.9588318085855032,
+      "median_first_step": 129.0
+    },
+    {
+      "name": "inv/stone>=8",
+      "state_share": 0.3557730342992946,
+      "episode_share": 0.9452850105559465,
+      "median_first_step": 140.0
+    },
+    {
+      "name": "inv/stone>=9",
+      "state_share": 0.24735060643119652,
+      "episode_share": 0.9281315974665728,
+      "median_first_step": 151.0
+    },
+    {
+      "name": "inv/coal>=2",
+      "state_share": 0.4167983253799651,
+      "episode_share": 0.8066502463054187,
+      "median_first_step": 123.0
+    },
+    {
+      "name": "inv/coal>=3",
+      "state_share": 0.2531982232574559,
+      "episode_share": 0.5855911330049262,
+      "median_first_step": 155.0
+    },
+    {
+      "name": "inv/coal>=4",
+      "state_share": 0.13951581638120694,
+      "episode_share": 0.38221323011963404,
+      "median_first_step": 194.0
+    },
+    {
+      "name": "inv/coal>=5",
+      "state_share": 0.0718023283301709,
+      "episode_share": 0.22246657283603097,
+      "median_first_step": 229.0
+    },
+    {
+      "name": "inv/coal>=6",
+      "state_share": 0.0343668640825049,
+      "episode_share": 0.12306474313863476,
+      "median_first_step": 262.0
+    },
+    {
+      "name": "inv/coal>=7",
+      "state_share": 0.015066025038926326,
+      "episode_share": 0.061048557353976074,
+      "median_first_step": 287.5
+    },
+    {
+      "name": "inv/coal>=8",
+      "state_share": 0.006164582716080513,
+      "episode_share": 0.03034834623504574,
+      "median_first_step": 313.0
+    },
+    {
+      "name": "inv/coal>=9",
+      "state_share": 0.0019455283579078754,
+      "episode_share": 0.013194933145672062,
+      "median_first_step": 322.5
+    },
+    {
+      "name": "inv/iron>=2",
+      "state_share": 0.2289937702117466,
+      "episode_share": 0.6673997185080929,
+      "median_first_step": 158.0
+    },
+    {
+      "name": "inv/iron>=3",
+      "state_share": 0.10164400692163673,
+      "episode_share": 0.36725897255453904,
+      "median_first_step": 200.0
+    },
+    {
+      "name": "inv/iron>=4",
+      "state_share": 0.0397434644746049,
+      "episode_share": 0.1644088669950739,
+      "median_first_step": 233.0
+    },
+    {
+      "name": "inv/iron>=5",
+      "state_share": 0.013972108577660385,
+      "episode_share": 0.06263194933145672,
+      "median_first_step": 270.0
+    },
+    {
+      "name": "inv/iron>=6",
+      "state_share": 0.004713119275308417,
+      "episode_share": 0.022695285010555948,
+      "median_first_step": 303.5
+    },
+    {
+      "name": "inv/iron>=7",
+      "state_share": 0.001369907270240114,
+      "episode_share": 0.007741027445460943,
+      "median_first_step": 333.5
+    },
+    {
+      "name": "inv/iron>=8",
+      "state_share": 0.00028859852615786125,
+      "episode_share": 0.0017593244194229415,
+      "median_first_step": 338.0
+    },
+    {
+      "name": "inv/iron>=9",
+      "state_share": 5.5749749421620976e-05,
+      "episode_share": 0.0004398311048557354,
+      "median_first_step": 335.0
+    },
+    {
+      "name": "inv/diamond>=2",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=3",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=4",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=5",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=6",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=7",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=8",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/diamond>=9",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/sapling>=2",
+      "state_share": 0.020370919039544105,
+      "episode_share": 0.04934904996481351,
+      "median_first_step": 316.0
+    },
+    {
+      "name": "inv/sapling>=3",
+      "state_share": 0.0030016216676227517,
+      "episode_share": 0.010467980295566502,
+      "median_first_step": 398.0
+    },
+    {
+      "name": "inv/sapling>=4",
+      "state_share": 0.0005836979064885616,
+      "episode_share": 0.0028149190710767065,
+      "median_first_step": 396.0
+    },
+    {
+      "name": "inv/sapling>=5",
+      "state_share": 0.00018616082404039513,
+      "episode_share": 0.0008796622097114708,
+      "median_first_step": 358.5
+    },
+    {
+      "name": "inv/sapling>=6",
+      "state_share": 8.510209098989491e-05,
+      "episode_share": 0.0004398311048557354,
+      "median_first_step": 392.0
+    },
+    {
+      "name": "inv/sapling>=7",
+      "state_share": 3.9399116199025423e-07,
+      "episode_share": 0.00017593244194229416,
+      "median_first_step": 389.5
+    },
+    {
+      "name": "inv/sapling>=8",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    },
+    {
+      "name": "inv/sapling>=9",
+      "state_share": 0.0,
+      "episode_share": 0.0,
+      "median_first_step": null
+    }
+  ]
+}

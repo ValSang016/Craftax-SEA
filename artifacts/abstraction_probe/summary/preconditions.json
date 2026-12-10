@@ -1,0 +1,609 @@
+{
+  "collect_wood": {
+    "events": 217379,
+    "mined": [
+      "adj/tree"
+    ],
+    "truth": [
+      "adj/tree"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "adj/tree": 1.0
+    },
+    "base_rate": {
+      "adj/tree": 0.12442299994326528
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.359,
+      "vital/food<9": 0.632,
+      "vital/drink<9": 0.814,
+      "vital/energy<9": 0.685
+    }
+  },
+  "place_table": {
+    "events": 57201,
+    "mined": [
+      "inv/wood>=2"
+    ],
+    "truth": [
+      "inv/wood>=2"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/wood>=2": 1.0
+    },
+    "base_rate": {
+      "inv/wood>=2": 0.4821015724975257
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.407,
+      "vital/food<9": 0.688,
+      "vital/drink<9": 0.875,
+      "vital/energy<9": 0.762
+    }
+  },
+  "eat_cow": {
+    "events": 46496,
+    "mined": [
+      "tool/wood_pickaxe",
+      "adj/cow"
+    ],
+    "truth": [
+      "adj/cow"
+    ],
+    "missing": [],
+    "extra": [
+      "tool/wood_pickaxe"
+    ],
+    "necessity": {
+      "tool/wood_pickaxe": 0.9999784927735719,
+      "adj/cow": 1.0
+    },
+    "base_rate": {
+      "tool/wood_pickaxe": 0.9382032742241526,
+      "adj/cow": 0.02688063801352808
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.45,
+      "vital/food<9": 0.77,
+      "vital/drink<9": 0.91,
+      "vital/energy<9": 0.845
+    }
+  },
+  "collect_sapling": {
+    "events": 14633,
+    "mined": [],
+    "truth": [],
+    "missing": [],
+    "extra": [],
+    "necessity": {},
+    "base_rate": {},
+    "vital_necessity": {
+      "vital/health<9": 0.132,
+      "vital/food<9": 0.232,
+      "vital/drink<9": 0.292,
+      "vital/energy<9": 0.251
+    }
+  },
+  "collect_drink": {
+    "events": 240577,
+    "mined": [
+      "adj/water"
+    ],
+    "truth": [
+      "adj/water"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "adj/water": 1.0
+    },
+    "base_rate": {
+      "adj/water": 0.15233195488958792
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.616,
+      "vital/food<9": 0.871,
+      "vital/drink<9": 0.399,
+      "vital/energy<9": 0.878
+    }
+  },
+  "make_wood_pickaxe": {
+    "events": 11353,
+    "mined": [
+      "inv/wood>=1",
+      "adj/crafting_table"
+    ],
+    "truth": [
+      "inv/wood>=1",
+      "near/crafting_table"
+    ],
+    "missing": [
+      "near/crafting_table"
+    ],
+    "extra": [
+      "adj/crafting_table"
+    ],
+    "necessity": {
+      "adj/crafting_table": 0.9999119175548313,
+      "near/crafting_table": 1.0,
+      "inv/wood>=1": 1.0
+    },
+    "base_rate": {
+      "adj/crafting_table": 0.04416759123259347,
+      "near/crafting_table": 0.08764845586983792,
+      "inv/wood>=1": 0.7258853769392245
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.038,
+      "vital/food<9": 0.419,
+      "vital/drink<9": 0.51,
+      "vital/energy<9": 0.264
+    }
+  },
+  "make_wood_sword": {
+    "events": 11141,
+    "mined": [
+      "inv/wood>=1",
+      "tool/wood_pickaxe",
+      "adj/crafting_table"
+    ],
+    "truth": [
+      "inv/wood>=1",
+      "near/crafting_table"
+    ],
+    "missing": [
+      "near/crafting_table"
+    ],
+    "extra": [
+      "tool/wood_pickaxe",
+      "adj/crafting_table"
+    ],
+    "necessity": {
+      "tool/wood_pickaxe": 0.9998204829009963,
+      "adj/crafting_table": 0.9992819316039853,
+      "near/crafting_table": 1.0,
+      "inv/wood>=1": 1.0
+    },
+    "base_rate": {
+      "tool/wood_pickaxe": 0.9382032742241526,
+      "adj/crafting_table": 0.04416759123259347,
+      "near/crafting_table": 0.08764845586983792,
+      "inv/wood>=1": 0.7258853769392245
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.044,
+      "vital/food<9": 0.459,
+      "vital/drink<9": 0.559,
+      "vital/energy<9": 0.285
+    }
+  },
+  "place_plant": {
+    "events": 11367,
+    "mined": [
+      "inv/sapling>=1"
+    ],
+    "truth": [
+      "inv/sapling>=1"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/sapling>=1": 1.0
+    },
+    "base_rate": {
+      "inv/sapling>=1": 0.12491351893994314
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.01,
+      "vital/food<9": 0.08,
+      "vital/drink<9": 0.13,
+      "vital/energy<9": 0.053
+    }
+  },
+  "defeat_zombie": {
+    "events": 30235,
+    "mined": [
+      "tool/stone_sword",
+      "adj/zombie"
+    ],
+    "truth": [
+      "adj/zombie"
+    ],
+    "missing": [],
+    "extra": [
+      "tool/stone_sword"
+    ],
+    "necessity": {
+      "tool/stone_sword": 0.9968248718372746,
+      "adj/zombie": 1.0
+    },
+    "base_rate": {
+      "tool/stone_sword": 0.7933937925904446,
+      "adj/zombie": 0.06882592209691553
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.688,
+      "vital/food<9": 0.808,
+      "vital/drink<9": 0.91,
+      "vital/energy<9": 0.982
+    }
+  },
+  "collect_stone": {
+    "events": 382420,
+    "mined": [
+      "adj/stone"
+    ],
+    "truth": [
+      "adj/stone",
+      "tool/wood_pickaxe"
+    ],
+    "missing": [
+      "tool/wood_pickaxe"
+    ],
+    "extra": [],
+    "necessity": {
+      "adj/stone": 1.0,
+      "tool/wood_pickaxe": 1.0
+    },
+    "base_rate": {
+      "adj/stone": 0.3022186036322833,
+      "tool/wood_pickaxe": 0.9382032742241526
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.441,
+      "vital/food<9": 0.817,
+      "vital/drink<9": 0.949,
+      "vital/energy<9": 0.91
+    }
+  },
+  "place_stone": {
+    "events": 43384,
+    "mined": [
+      "inv/stone>=1"
+    ],
+    "truth": [
+      "inv/stone>=1"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/stone>=1": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.481,
+      "vital/food<9": 0.788,
+      "vital/drink<9": 0.818,
+      "vital/energy<9": 0.895
+    }
+  },
+  "eat_plant": {
+    "events": 54,
+    "mined": [
+      "inv/stone>=1",
+      "adj/ripe_plant"
+    ],
+    "truth": [
+      "adj/ripe_plant"
+    ],
+    "missing": [],
+    "extra": [
+      "inv/stone>=1"
+    ],
+    "necessity": {
+      "inv/stone>=1": 1.0,
+      "adj/ripe_plant": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392,
+      "adj/ripe_plant": 5.8310691974557626e-05
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.556,
+      "vital/food<9": 0.778,
+      "vital/drink<9": 0.759,
+      "vital/energy<9": 0.963
+    }
+  },
+  "defeat_skeleton": {
+    "events": 29512,
+    "mined": [
+      "tool/stone_sword",
+      "adj/skeleton"
+    ],
+    "truth": [
+      "adj/skeleton"
+    ],
+    "missing": [],
+    "extra": [
+      "tool/stone_sword"
+    ],
+    "necessity": {
+      "tool/stone_sword": 0.9971198156682027,
+      "adj/skeleton": 1.0
+    },
+    "base_rate": {
+      "tool/stone_sword": 0.7933937925904446,
+      "adj/skeleton": 0.012059478481778697
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.594,
+      "vital/food<9": 0.82,
+      "vital/drink<9": 0.942,
+      "vital/energy<9": 0.974
+    }
+  },
+  "make_stone_pickaxe": {
+    "events": 15508,
+    "mined": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "near/crafting_table"
+    ],
+    "truth": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "near/crafting_table"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/stone>=1": 1.0,
+      "near/crafting_table": 1.0,
+      "inv/wood>=1": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392,
+      "near/crafting_table": 0.08764845586983792,
+      "inv/wood>=1": 0.7258853769392245
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.279,
+      "vital/food<9": 0.717,
+      "vital/drink<9": 0.984,
+      "vital/energy<9": 0.634
+    }
+  },
+  "make_stone_sword": {
+    "events": 14549,
+    "mined": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "near/crafting_table"
+    ],
+    "truth": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "near/crafting_table"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/stone>=1": 1.0,
+      "near/crafting_table": 1.0,
+      "inv/wood>=1": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392,
+      "near/crafting_table": 0.08764845586983792,
+      "inv/wood>=1": 0.7258853769392245
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.27,
+      "vital/food<9": 0.689,
+      "vital/drink<9": 0.987,
+      "vital/energy<9": 0.645
+    }
+  },
+  "wake_up": {
+    "events": 15044,
+    "mined": [
+      "sleeping"
+    ],
+    "truth": [
+      "sleeping"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "sleeping": 1.0
+    },
+    "base_rate": {
+      "sleeping": 0.08680137487155888
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.172,
+      "vital/food<9": 0.856,
+      "vital/drink<9": 0.848,
+      "vital/energy<9": 0.182
+    }
+  },
+  "place_furnace": {
+    "events": 72504,
+    "mined": [
+      "inv/stone>=1"
+    ],
+    "truth": [
+      "inv/stone>=1"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/stone>=1": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.569,
+      "vital/food<9": 0.779,
+      "vital/drink<9": 0.904,
+      "vital/energy<9": 0.927
+    }
+  },
+  "collect_coal": {
+    "events": 49392,
+    "mined": [
+      "adj/coal"
+    ],
+    "truth": [
+      "adj/coal",
+      "tool/wood_pickaxe"
+    ],
+    "missing": [
+      "tool/wood_pickaxe"
+    ],
+    "extra": [],
+    "necessity": {
+      "tool/wood_pickaxe": 1.0,
+      "adj/coal": 1.0
+    },
+    "base_rate": {
+      "tool/wood_pickaxe": 0.9382032742241526,
+      "adj/coal": 0.016999733661974496
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.429,
+      "vital/food<9": 0.83,
+      "vital/drink<9": 0.973,
+      "vital/energy<9": 0.925
+    }
+  },
+  "collect_iron": {
+    "events": 37437,
+    "mined": [
+      "tool/stone_pickaxe",
+      "adj/iron"
+    ],
+    "truth": [
+      "adj/iron",
+      "tool/stone_pickaxe"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "tool/stone_pickaxe": 1.0,
+      "adj/iron": 1.0
+    },
+    "base_rate": {
+      "tool/stone_pickaxe": 0.7883089426537984,
+      "adj/iron": 0.01333600984662712
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.472,
+      "vital/food<9": 0.84,
+      "vital/drink<9": 0.984,
+      "vital/energy<9": 0.972
+    }
+  },
+  "collect_diamond": {
+    "events": 47,
+    "skipped": "fewer than 50 events"
+  },
+  "make_iron_pickaxe": {
+    "events": 15237,
+    "mined": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "inv/coal>=1",
+      "inv/iron>=1",
+      "tool/stone_sword",
+      "near/crafting_table",
+      "near/furnace"
+    ],
+    "truth": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "inv/coal>=1",
+      "inv/iron>=1",
+      "near/crafting_table",
+      "near/furnace"
+    ],
+    "missing": [],
+    "extra": [
+      "tool/stone_sword"
+    ],
+    "necessity": {
+      "inv/stone>=1": 1.0,
+      "near/furnace": 1.0,
+      "near/crafting_table": 1.0,
+      "tool/stone_sword": 0.9962591061232526,
+      "inv/coal>=1": 1.0,
+      "inv/iron>=1": 1.0,
+      "inv/wood>=1": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392,
+      "near/furnace": 0.19543419402015974,
+      "near/crafting_table": 0.08764845586983792,
+      "tool/stone_sword": 0.7933937925904446,
+      "inv/coal>=1": 0.634703411333077,
+      "inv/iron>=1": 0.44675485239515106,
+      "inv/wood>=1": 0.7258853769392245
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.65,
+      "vital/food<9": 0.835,
+      "vital/drink<9": 0.975,
+      "vital/energy<9": 0.996
+    }
+  },
+  "make_iron_sword": {
+    "events": 8597,
+    "mined": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "inv/coal>=1",
+      "inv/iron>=1",
+      "near/crafting_table",
+      "near/furnace"
+    ],
+    "truth": [
+      "inv/wood>=1",
+      "inv/stone>=1",
+      "inv/coal>=1",
+      "inv/iron>=1",
+      "near/crafting_table",
+      "near/furnace"
+    ],
+    "missing": [],
+    "extra": [],
+    "necessity": {
+      "inv/stone>=1": 1.0,
+      "near/furnace": 1.0,
+      "inv/wood>=1": 1.0,
+      "inv/coal>=1": 1.0,
+      "inv/iron>=1": 1.0,
+      "near/crafting_table": 1.0
+    },
+    "base_rate": {
+      "inv/stone>=1": 0.8681583434720392,
+      "near/furnace": 0.19543419402015974,
+      "inv/wood>=1": 0.7258853769392245,
+      "inv/coal>=1": 0.634703411333077,
+      "inv/iron>=1": 0.44675485239515106,
+      "near/crafting_table": 0.08764845586983792
+    },
+    "vital_necessity": {
+      "vital/health<9": 0.417,
+      "vital/food<9": 0.786,
+      "vital/drink<9": 0.999,
+      "vital/energy<9": 1.0
+    }
+  },
+  "_summary": {
+    "correct": 35,
+    "missing": 4,
+    "extra": 8,
+    "precision": 0.813953488372093,
+    "recall": 0.8974358974358975,
+    "threshold": 0.995,
+    "rows": 5076256
+  }
+}

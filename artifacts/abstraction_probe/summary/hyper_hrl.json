@@ -1,0 +1,1519 @@
+{
+  "H0": {
+    "seeds": {
+      "hrl_H0_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 79.17528015640616,
+        "crafter_score21": 91.84043109295132,
+        "episode_length": 500.15550878536425,
+        "episode_return": 19.70108094242604,
+        "option/success_rate": 0.6498264294201718,
+        "option/timeout_rate": 0.1200168712516898,
+        "option/candidates_mean": 4.911958012234158,
+        "survival/low_drink_right_choice": 0.26282173803685743,
+        "survival/low_food_right_choice": 0.5335578420564832,
+        "survival/low_energy_right_choice": 0.024359150714211103,
+        "survival/low_health_right_choice": 0.8267227885976537,
+        "survival/low_drink_decision_frac": 0.40394241359080724,
+        "survival/low_energy_decision_frac": 0.32918499917597716,
+        "achievements/collect_diamond": 32.61759607766113,
+        "achievements/make_iron_pickaxe": 88.49509451096684,
+        "achievements/make_iron_sword": 93.73804162506165,
+        "achievements/defeat_zombie": 98.14592996366765,
+        "achievements/eat_plant": 2.6894611754400635,
+        "codes/near_perplexity": 6.66195099575622,
+        "codes/far_perplexity": 5.613058694528044,
+        "sel/entropy": null,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H0_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 78.91361323960817,
+        "crafter_score21": 91.57363201892731,
+        "episode_length": 496.22227818603926,
+        "episode_return": 19.66217584620984,
+        "option/success_rate": 0.6499619870870851,
+        "option/timeout_rate": 0.12031740131967995,
+        "option/candidates_mean": 4.925730141473986,
+        "survival/low_drink_right_choice": 0.26688944497163525,
+        "survival/low_food_right_choice": 0.5300123603277614,
+        "survival/low_energy_right_choice": 0.02572356938150469,
+        "survival/low_health_right_choice": 0.8376775226021821,
+        "survival/low_drink_decision_frac": 0.3976897944227101,
+        "survival/low_energy_decision_frac": 0.33215622976344156,
+        "achievements/collect_diamond": 31.613648023214214,
+        "achievements/make_iron_pickaxe": 88.00192113968035,
+        "achievements/make_iron_sword": 93.6881024750624,
+        "achievements/defeat_zombie": 97.99117436968105,
+        "achievements/eat_plant": 2.6644606149236014,
+        "codes/near_perplexity": 5.41728917664277,
+        "codes/far_perplexity": 4.726644767615662,
+        "sel/entropy": null,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H0_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 78.88589530666927,
+        "crafter_score21": 91.66725443613609,
+        "episode_length": 500.1039858071157,
+        "episode_return": 19.679726891419744,
+        "option/success_rate": 0.6491447568970851,
+        "option/timeout_rate": 0.12084470611227673,
+        "option/candidates_mean": 4.923777851802591,
+        "survival/low_drink_right_choice": 0.26386682469443123,
+        "survival/low_food_right_choice": 0.5268783172437843,
+        "survival/low_energy_right_choice": 0.02458654425266039,
+        "survival/low_health_right_choice": 0.8261118928133664,
+        "survival/low_drink_decision_frac": 0.4013780706173708,
+        "survival/low_energy_decision_frac": 0.3300904090293811,
+        "achievements/collect_diamond": 31.684762217614285,
+        "achievements/make_iron_pickaxe": 88.11231943686678,
+        "achievements/make_iron_sword": 93.71995093859591,
+        "achievements/defeat_zombie": 98.16646363953988,
+        "achievements/eat_plant": 2.550484527596314,
+        "codes/near_perplexity": 6.305948075636816,
+        "codes/far_perplexity": 5.569090520420325,
+        "sel/entropy": null,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 78.99159623422787,
+        "sd": 0.13037614403896283,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 91.69377251600491,
+        "sd": 0.11052252529074076,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 498.82725759283977,
+        "sd": 1.842118696268476,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 19.680994560018544,
+        "sd": 0.015908213091674322,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.6496443911347806,
+        "sd": 0.00035760289789371467,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.12039299289454881,
+        "sd": 0.0003421629278030269,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.920488668503578,
+        "sd": 0.006084512088382607,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.2645260025676413,
+        "sd": 0.0017248084972361804,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.5301495065426763,
+        "sd": 0.002728628439841036,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.024889754782792064,
+        "sd": 0.0005968595837670415,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.8301707346710674,
+        "sd": 0.005313956291180297,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.401003426210296,
+        "sd": 0.002566330770981313,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.33047721265626656,
+        "sd": 0.0012434536810298042,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 31.972002106163206,
+        "sd": 0.45742612459072785,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 88.20311169583799,
+        "sd": 0.21132505649408287,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 93.71536501290666,
+        "sd": 0.020643848340893875,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 98.10118932429619,
+        "sd": 0.07824268076711183,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 2.6348021059866595,
+        "sd": 0.060488828311478955,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 6.128396082678602,
+        "sd": 0.5234114338594931,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.302931327521343,
+        "sd": 0.40789128406928493,
+        "n": 3
+      }
+    }
+  },
+  "H1": {
+    "seeds": {
+      "hrl_H1_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 80.9358928062616,
+        "crafter_score21": 93.43593333716628,
+        "episode_length": 522.082966146507,
+        "episode_return": 19.98739431046997,
+        "option/success_rate": 0.5089396461596671,
+        "option/timeout_rate": 0.22702906941972748,
+        "option/candidates_mean": 4.737998723352088,
+        "survival/low_drink_right_choice": 0.14927104443420697,
+        "survival/low_food_right_choice": 0.4930700823293705,
+        "survival/low_energy_right_choice": 0.0660547173730441,
+        "survival/low_health_right_choice": 0.7406969124239584,
+        "survival/low_drink_decision_frac": 0.32612457186749844,
+        "survival/low_energy_decision_frac": 0.2903106071839354,
+        "achievements/collect_diamond": 36.228504154940495,
+        "achievements/make_iron_pickaxe": 90.71834272055818,
+        "achievements/make_iron_sword": 94.9557359806574,
+        "achievements/defeat_zombie": 99.02718455561053,
+        "achievements/eat_plant": 3.161899224177357,
+        "codes/near_perplexity": 6.813873840397383,
+        "codes/far_perplexity": 5.499011720874305,
+        "sel/entropy": 0.6293621523039682,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H1_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.28300853860317,
+        "crafter_score21": 93.37837789938705,
+        "episode_length": 536.6792476326792,
+        "episode_return": 19.9881606883132,
+        "option/success_rate": 0.4764775555302324,
+        "option/timeout_rate": 0.2462646491467771,
+        "option/candidates_mean": 4.842316052251251,
+        "survival/low_drink_right_choice": 0.0517368995717346,
+        "survival/low_food_right_choice": 0.6596205487720866,
+        "survival/low_energy_right_choice": 0.07303076929803802,
+        "survival/low_health_right_choice": 0.80103531029573,
+        "survival/low_drink_decision_frac": 0.3057250830677427,
+        "survival/low_energy_decision_frac": 0.2550633518431319,
+        "achievements/collect_diamond": 35.715314074576,
+        "achievements/make_iron_pickaxe": 91.1797409503827,
+        "achievements/make_iron_sword": 94.56312692093204,
+        "achievements/defeat_zombie": 98.9113655221452,
+        "achievements/eat_plant": 3.627188573842749,
+        "codes/near_perplexity": 5.611731464597509,
+        "codes/far_perplexity": 4.707422497510048,
+        "sel/entropy": 0.606036502974374,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H1_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 80.96370152281088,
+        "crafter_score21": 93.68899111956891,
+        "episode_length": 524.2741331764609,
+        "episode_return": 20.03481537667125,
+        "option/success_rate": 0.3061674367657527,
+        "option/timeout_rate": 0.37272395216792026,
+        "option/candidates_mean": 4.83958352073922,
+        "survival/low_drink_right_choice": 0.037684810095492315,
+        "survival/low_food_right_choice": 0.482484125580845,
+        "survival/low_energy_right_choice": 0.06404238907002836,
+        "survival/low_health_right_choice": 0.6466780894991905,
+        "survival/low_drink_decision_frac": 0.34537712011405136,
+        "survival/low_energy_decision_frac": 0.4672528989221497,
+        "achievements/collect_diamond": 36.54061014167663,
+        "achievements/make_iron_pickaxe": 91.04511210509303,
+        "achievements/make_iron_sword": 94.53291175490874,
+        "achievements/defeat_zombie": 99.16458272803911,
+        "achievements/eat_plant": 2.9758732050782872,
+        "codes/near_perplexity": 6.153882896537575,
+        "codes/far_perplexity": 5.793578860429249,
+        "sel/entropy": 0.5420563825539181,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 81.06086762255855,
+        "sd": 0.15748708119479937,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 93.50110078537408,
+        "sd": 0.1349203230734698,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 527.6787823185491,
+        "sd": 6.426849157580232,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 20.003456791818138,
+        "sd": 0.02217607519741241,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.43052821281855075,
+        "sd": 0.08892936821751313,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.2820058902448083,
+        "sd": 0.06462624312755672,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.806632765447519,
+        "sd": 0.048544415970560285,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.07956425136714464,
+        "sd": 0.0496228647193527,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.545058252227434,
+        "sd": 0.08112297439590957,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.06770929191370349,
+        "sd": 0.0038514895355578494,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.7294701040729596,
+        "sd": 0.06351413922542738,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.32574225834976417,
+        "sd": 0.016190133481019445,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.33754228598307234,
+        "sd": 0.09284117112588326,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 36.16147612373104,
+        "sd": 0.34024301836462295,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 90.98106525867797,
+        "sd": 0.19373277217700924,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 94.6839248854994,
+        "sd": 0.19259489895062007,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 99.03437760193162,
+        "sd": 0.10350054195256457,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 3.254987001032798,
+        "sd": 0.2739244762668633,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 6.193162733844155,
+        "sd": 0.4915578990228008,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.333337692937867,
+        "sd": 0.4586355298251394,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.5924850126107534,
+        "sd": 0.03690805265538192,
+        "n": 3
+      }
+    }
+  },
+  "H2": {
+    "seeds": {
+      "hrl_H2_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.23034956102984,
+        "crafter_score21": 93.62919105070509,
+        "episode_length": 525.1953307486781,
+        "episode_return": 20.022733197958917,
+        "option/success_rate": 0.4521173492495704,
+        "option/timeout_rate": 0.2642194974928557,
+        "option/candidates_mean": 4.84346213749859,
+        "survival/low_drink_right_choice": 0.007658103027130885,
+        "survival/low_food_right_choice": 0.5833661827285994,
+        "survival/low_energy_right_choice": 0.06992147538492309,
+        "survival/low_health_right_choice": 0.6739271828615697,
+        "survival/low_drink_decision_frac": 0.3093120154643559,
+        "survival/low_energy_decision_frac": 0.28339260584871695,
+        "achievements/collect_diamond": 36.717954512514325,
+        "achievements/make_iron_pickaxe": 91.35706114878977,
+        "achievements/make_iron_sword": 94.74062554193982,
+        "achievements/defeat_zombie": 99.04514315646438,
+        "achievements/eat_plant": 3.320339741939246,
+        "codes/near_perplexity": 6.548515764759462,
+        "codes/far_perplexity": 5.392627208352418,
+        "sel/entropy": 0.5356831244059971,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H2_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.03364538737908,
+        "crafter_score21": 93.8011991222,
+        "episode_length": 526.4557872722991,
+        "episode_return": 20.054163880069982,
+        "option/success_rate": 0.26352899257919643,
+        "option/timeout_rate": 0.4055777895307946,
+        "option/candidates_mean": 4.8194064931405665,
+        "survival/low_drink_right_choice": 0.0640775419494352,
+        "survival/low_food_right_choice": 0.45298732763814503,
+        "survival/low_energy_right_choice": 0.06787278556296192,
+        "survival/low_health_right_choice": 0.6589527490889867,
+        "survival/low_drink_decision_frac": 0.3599940173255313,
+        "survival/low_energy_decision_frac": 0.5257222767152226,
+        "achievements/collect_diamond": 36.870013241926486,
+        "achievements/make_iron_pickaxe": 90.37118657322075,
+        "achievements/make_iron_sword": 95.07880729085039,
+        "achievements/defeat_zombie": 99.28927995974425,
+        "achievements/eat_plant": 2.9387645696865605,
+        "codes/near_perplexity": 5.318915258118812,
+        "codes/far_perplexity": 5.102173344554808,
+        "sel/entropy": 0.4315930587904794,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H2_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.47429091741223,
+        "crafter_score21": 93.76846225951333,
+        "episode_length": 539.2838261938845,
+        "episode_return": 20.06442777490156,
+        "option/success_rate": 0.27289872476409355,
+        "option/timeout_rate": 0.40875325354535436,
+        "option/candidates_mean": 4.783396921219359,
+        "survival/low_drink_right_choice": 0.11752423235059771,
+        "survival/low_food_right_choice": 0.48504995185190164,
+        "survival/low_energy_right_choice": 0.060180737679601574,
+        "survival/low_health_right_choice": 0.7277402058843725,
+        "survival/low_drink_decision_frac": 0.369830924084444,
+        "survival/low_energy_decision_frac": 0.5425878008917775,
+        "achievements/collect_diamond": 36.111330589709546,
+        "achievements/make_iron_pickaxe": 90.8107482735038,
+        "achievements/make_iron_sword": 95.03062887811106,
+        "achievements/defeat_zombie": 99.19789060092678,
+        "achievements/eat_plant": 3.4663054953326156,
+        "codes/near_perplexity": 6.243372634602968,
+        "codes/far_perplexity": 5.789263433186862,
+        "sel/entropy": 0.5961946087224144,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 81.24609528860707,
+        "sd": 0.1802370045934909,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 93.73295081080614,
+        "sd": 0.07457654415347297,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 530.3116480716207,
+        "sd": 6.365122300747423,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 20.047108284310152,
+        "sd": 0.017737822306229795,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.32951502219762013,
+        "sd": 0.08677728550421172,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.35951684685633495,
+        "sd": 0.06739787083533967,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.815421850619505,
+        "sd": 0.024682862930694507,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.06308662577572126,
+        "sd": 0.04485813214477898,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.5071344874062154,
+        "sd": 0.05547045157355843,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.06599166620916219,
+        "sd": 0.00419320484263115,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.6868733792783096,
+        "sd": 0.029536774303003745,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.34637898562477704,
+        "sd": 0.026516176085565224,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.4505675611519057,
+        "sd": 0.11841089684344894,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 36.56643278138345,
+        "sd": 0.3277386844702194,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 90.84633199850477,
+        "sd": 0.40326733961649996,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 94.95002057030042,
+        "sd": 0.14936532013851989,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 99.17743790571181,
+        "sd": 0.10071222777497078,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 3.241803268986141,
+        "sd": 0.22241229019669687,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 6.036934552493747,
+        "sd": 0.5227758364674964,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.42802132869803,
+        "sd": 0.2816176548565812,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.5211569306396303,
+        "sd": 0.06797879713068553,
+        "n": 3
+      }
+    }
+  },
+  "H3": {
+    "seeds": {
+      "hrl_H3_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.69094222104988,
+        "crafter_score21": 93.82279461145326,
+        "episode_length": 540.711143082353,
+        "episode_return": 20.072672932686658,
+        "option/success_rate": 0.29964342168485647,
+        "option/timeout_rate": 0.3900436833847105,
+        "option/candidates_mean": 4.768391256628123,
+        "survival/low_drink_right_choice": 0.14846619262830707,
+        "survival/low_food_right_choice": 0.4697709842090952,
+        "survival/low_energy_right_choice": 0.061031117701031305,
+        "survival/low_health_right_choice": 0.7313947156782011,
+        "survival/low_drink_decision_frac": 0.36505269506999954,
+        "survival/low_energy_decision_frac": 0.528952445548728,
+        "achievements/collect_diamond": 36.43281780859737,
+        "achievements/make_iron_pickaxe": 91.20533703744715,
+        "achievements/make_iron_sword": 95.14014415976477,
+        "achievements/defeat_zombie": 99.30606010894671,
+        "achievements/eat_plant": 3.6767275948437326,
+        "codes/near_perplexity": 6.715653471073323,
+        "codes/far_perplexity": 5.814820132086416,
+        "sel/entropy": 0.676973831653595,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H3_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.45343198070357,
+        "crafter_score21": 93.41805890472779,
+        "episode_length": 535.7692448556797,
+        "episode_return": 19.993758537708196,
+        "option/success_rate": 0.5083214289895879,
+        "option/timeout_rate": 0.22061804557240589,
+        "option/candidates_mean": 4.839381964120899,
+        "survival/low_drink_right_choice": 0.05648024005243979,
+        "survival/low_food_right_choice": 0.6809654338090537,
+        "survival/low_energy_right_choice": 0.09261312596849958,
+        "survival/low_health_right_choice": 0.8311608511669955,
+        "survival/low_drink_decision_frac": 0.2859374653111065,
+        "survival/low_energy_decision_frac": 0.20517529302724283,
+        "achievements/collect_diamond": 36.00744259787483,
+        "achievements/make_iron_pickaxe": 91.0316007938904,
+        "achievements/make_iron_sword": 95.62010520973561,
+        "achievements/defeat_zombie": 99.04855595072154,
+        "achievements/eat_plant": 3.8007370477887776,
+        "codes/near_perplexity": 5.64276171425642,
+        "codes/far_perplexity": 4.592573089981018,
+        "sel/entropy": 0.3934867909976414,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H3_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.57418844350748,
+        "crafter_score21": 93.83577025979308,
+        "episode_length": 539.779343753969,
+        "episode_return": 20.061508116357597,
+        "option/success_rate": 0.24542198846911775,
+        "option/timeout_rate": 0.4222092813817862,
+        "option/candidates_mean": 4.858466149797294,
+        "survival/low_drink_right_choice": 0.07811101790604894,
+        "survival/low_food_right_choice": 0.5280402687275663,
+        "survival/low_energy_right_choice": 0.06520427140026096,
+        "survival/low_health_right_choice": 0.7096733018095344,
+        "survival/low_drink_decision_frac": 0.3523166747701955,
+        "survival/low_energy_decision_frac": 0.5075464758585919,
+        "achievements/collect_diamond": 37.22613300706773,
+        "achievements/make_iron_pickaxe": 90.97267956260609,
+        "achievements/make_iron_sword": 95.03701507867017,
+        "achievements/defeat_zombie": 99.20396874816815,
+        "achievements/eat_plant": 3.522007843081936,
+        "codes/near_perplexity": 6.196266136038654,
+        "codes/far_perplexity": 5.76601910267732,
+        "sel/entropy": 0.5162292804036821,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 81.57285421508698,
+        "sd": 0.0969677392794431,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 93.69220792532472,
+        "sd": 0.19392499578127048,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 538.753243897334,
+        "sd": 2.1440227311511144,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 20.042646528917484,
+        "sd": 0.034868228559104764,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.35112894638118736,
+        "sd": 0.11333460311966047,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.34429033677963417,
+        "sd": 0.08842994640942808,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.822079790182105,
+        "sd": 0.03875474605013435,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.09435248352893193,
+        "sd": 0.03926994416435122,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.5595922289152384,
+        "sd": 0.08905960000367055,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.07294950502326396,
+        "sd": 0.014008266475139612,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.7574096228849103,
+        "sd": 0.05289856778118322,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.3344356117171005,
+        "sd": 0.03468529185771379,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.4138914048115209,
+        "sd": 0.1478430820686902,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 36.555464471179974,
+        "sd": 0.5050301847392752,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 91.06987246464787,
+        "sd": 0.09876205660333795,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 95.26575481605686,
+        "sd": 0.2540761735740875,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 99.18619493594547,
+        "sd": 0.10587423097401734,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 3.6664908285714817,
+        "sd": 0.1140207172020699,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 6.184893773789466,
+        "sd": 0.4380800371536081,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.391137441581584,
+        "sd": 0.5650216236884342,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.5288966343516396,
+        "sd": 0.11607920269367723,
+        "n": 3
+      }
+    }
+  },
+  "H4": {
+    "seeds": {
+      "hrl_H4_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.07443271424555,
+        "crafter_score21": 93.93031498765548,
+        "episode_length": 523.4070965241798,
+        "episode_return": 20.073782101558784,
+        "option/success_rate": 0.27548211222043045,
+        "option/timeout_rate": 0.39865943353679817,
+        "option/candidates_mean": 4.776503894249208,
+        "survival/low_drink_right_choice": 0.13170914237460768,
+        "survival/low_food_right_choice": 0.38684327193085544,
+        "survival/low_energy_right_choice": 0.06062389031539832,
+        "survival/low_health_right_choice": 0.6549376314540428,
+        "survival/low_drink_decision_frac": 0.37069970354191856,
+        "survival/low_energy_decision_frac": 0.5494884563166901,
+        "achievements/collect_diamond": 37.34717349716248,
+        "achievements/make_iron_pickaxe": 90.91226593492244,
+        "achievements/make_iron_sword": 95.25834966635638,
+        "achievements/defeat_zombie": 99.31208358929825,
+        "achievements/eat_plant": 2.87215237154683,
+        "codes/near_perplexity": 6.615268876501832,
+        "codes/far_perplexity": 5.765641933006377,
+        "sel/entropy": 0.43571830817631313,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H4_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.70374018198636,
+        "crafter_score21": 93.89933835185022,
+        "episode_length": 537.3626996307268,
+        "episode_return": 20.089998905209423,
+        "option/success_rate": 0.279705722247889,
+        "option/timeout_rate": 0.4043547848963482,
+        "option/candidates_mean": 4.762328482909722,
+        "survival/low_drink_right_choice": 0.1974246733479999,
+        "survival/low_food_right_choice": 0.41324131311082885,
+        "survival/low_energy_right_choice": 0.05862120239849312,
+        "survival/low_health_right_choice": 0.7190758651687081,
+        "survival/low_drink_decision_frac": 0.3759196410055961,
+        "survival/low_energy_decision_frac": 0.5551889950891697,
+        "achievements/collect_diamond": 36.36891284403114,
+        "achievements/make_iron_pickaxe": 91.36433760747089,
+        "achievements/make_iron_sword": 95.36552036698261,
+        "achievements/defeat_zombie": 99.34034159994312,
+        "achievements/eat_plant": 3.6317468604702756,
+        "codes/near_perplexity": 5.496876536722994,
+        "codes/far_perplexity": 5.175209826343003,
+        "sel/entropy": 0.5267087297780172,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H4_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.28362137432235,
+        "crafter_score21": 93.69668833520039,
+        "episode_length": 535.4385514541175,
+        "episode_return": 20.050487798884863,
+        "option/success_rate": 0.2641648307758225,
+        "option/timeout_rate": 0.4103760681857937,
+        "option/candidates_mean": 4.828833074431339,
+        "survival/low_drink_right_choice": 0.09832807393664786,
+        "survival/low_food_right_choice": 0.5036718084897094,
+        "survival/low_energy_right_choice": 0.06351978802937594,
+        "survival/low_health_right_choice": 0.7334669029816199,
+        "survival/low_drink_decision_frac": 0.36412927239270554,
+        "survival/low_energy_decision_frac": 0.5228407322361478,
+        "achievements/collect_diamond": 35.93601578375603,
+        "achievements/make_iron_pickaxe": 90.77396375284914,
+        "achievements/make_iron_sword": 94.65564109930678,
+        "achievements/defeat_zombie": 99.27995540741233,
+        "achievements/eat_plant": 3.3276883841003526,
+        "codes/near_perplexity": 6.214331006911904,
+        "codes/far_perplexity": 5.770054599051444,
+        "sel/entropy": 0.555399250132697,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 81.35393142351809,
+        "sd": 0.26167995656529175,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 93.8421138915687,
+        "sd": 0.10360608838360186,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 532.069449203008,
+        "sd": 6.17537324111879,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 20.071422935217687,
+        "sd": 0.01621637300418726,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.27311755508138064,
+        "sd": 0.006561157153252307,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.40446342887298004,
+        "sd": 0.00478391293885068,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.789221817196756,
+        "sd": 0.028600983041836225,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.14248729655308515,
+        "sd": 0.04116762853946264,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.43458546451046454,
+        "sd": 0.05002603547386631,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.06092162691442246,
+        "sd": 0.0020108904507823992,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.7024934665347903,
+        "sd": 0.03413642804984729,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.37024953898007346,
+        "sd": 0.004823911559893741,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.5425060612140026,
+        "sd": 0.014098886680150224,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 36.550700708316555,
+        "sd": 0.5902692288143998,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 91.01685576508082,
+        "sd": 0.252110553110672,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 95.09317037754859,
+        "sd": 0.31245830842666505,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 99.31079353221791,
+        "sd": 0.024669431118210485,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 3.2771958720391527,
+        "sd": 0.31215174432894593,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 6.108825473378911,
+        "sd": 0.4626365885685778,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.570302119466941,
+        "sd": 0.27937824774530484,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.5059420960290091,
+        "sd": 0.0510184396392841,
+        "n": 3
+      }
+    }
+  },
+  "H4J": {
+    "seeds": {
+      "hrl_H4J_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.23378040997136,
+        "crafter_score21": 93.35504787296153,
+        "episode_length": 531.5978558892392,
+        "episode_return": 19.98100692457255,
+        "option/success_rate": 0.5538413666465748,
+        "option/timeout_rate": 0.19187224231453462,
+        "option/candidates_mean": 4.8014511489870575,
+        "survival/low_drink_right_choice": 0.07246110429154784,
+        "survival/low_food_right_choice": 0.6017930742933038,
+        "survival/low_energy_right_choice": 0.0926203063947851,
+        "survival/low_health_right_choice": 0.756688885979217,
+        "survival/low_drink_decision_frac": 0.29003240655906887,
+        "survival/low_energy_decision_frac": 0.18008125588635265,
+        "achievements/collect_diamond": 35.81097060880507,
+        "achievements/make_iron_pickaxe": 91.4581581345449,
+        "achievements/make_iron_sword": 94.92586698584374,
+        "achievements/defeat_zombie": 99.05549818615613,
+        "achievements/eat_plant": 3.585691207844733,
+        "codes/near_perplexity": 6.504407749097486,
+        "codes/far_perplexity": 4.821794646639195,
+        "sel/entropy": 0.35390298962593075,
+        "vq/ce": 1.280820952142988,
+        "vq/far_mse": 0.4658040566103799
+      },
+      "hrl_H4J_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.28731476952892,
+        "crafter_score21": 93.8860043804499,
+        "episode_length": 531.3556638158251,
+        "episode_return": 20.072400970624724,
+        "option/success_rate": 0.2419483095526085,
+        "option/timeout_rate": 0.4249552577501956,
+        "option/candidates_mean": 4.832170808373718,
+        "survival/low_drink_right_choice": 0.0723867667661909,
+        "survival/low_food_right_choice": 0.45242183987654727,
+        "survival/low_energy_right_choice": 0.06541467901855068,
+        "survival/low_health_right_choice": 0.6529547641011063,
+        "survival/low_drink_decision_frac": 0.36561536386702004,
+        "survival/low_energy_decision_frac": 0.5371146026328991,
+        "achievements/collect_diamond": 36.99728819305847,
+        "achievements/make_iron_pickaxe": 90.9443317114752,
+        "achievements/make_iron_sword": 94.87770194992335,
+        "achievements/defeat_zombie": 99.33428828479771,
+        "achievements/eat_plant": 3.1460794399564405,
+        "codes/near_perplexity": 4.6302179433518615,
+        "codes/far_perplexity": 4.788692688714769,
+        "sel/entropy": 0.42874630689620974,
+        "vq/ce": 1.29391873223441,
+        "vq/far_mse": 0.45203516994203846
+      },
+      "hrl_H4J_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 80.89141574403621,
+        "crafter_score21": 93.78379380251184,
+        "episode_length": 524.6789874098935,
+        "episode_return": 20.055557718530796,
+        "option/success_rate": 0.2513065760728533,
+        "option/timeout_rate": 0.4144043617861128,
+        "option/candidates_mean": 4.830170446522475,
+        "survival/low_drink_right_choice": 0.08637168179697362,
+        "survival/low_food_right_choice": 0.4376551920380938,
+        "survival/low_energy_right_choice": 0.06380466292009165,
+        "survival/low_health_right_choice": 0.6655588963608717,
+        "survival/low_drink_decision_frac": 0.36373147262926653,
+        "survival/low_energy_decision_frac": 0.5381012289264768,
+        "achievements/collect_diamond": 36.44943530660415,
+        "achievements/make_iron_pickaxe": 90.6645939843681,
+        "achievements/make_iron_sword": 94.9965718014574,
+        "achievements/defeat_zombie": 99.21777357156871,
+        "achievements/eat_plant": 2.8039363521566067,
+        "codes/near_perplexity": 5.3488850262550285,
+        "codes/far_perplexity": 5.411552326240122,
+        "sel/entropy": 0.4390330825533186,
+        "vq/ce": 1.2908189705439976,
+        "vq/far_mse": 0.4548876626150949
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 81.13750364117882,
+        "sd": 0.17537753895214583,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 93.67494868530775,
+        "sd": 0.23002050323893433,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 529.2108357049859,
+        "sd": 3.206025678562736,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 20.03632187124269,
+        "sd": 0.039713400585656006,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.3490320840906789,
+        "sd": 0.14487241732840106,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.34374395395028096,
+        "sd": 0.1074758668966812,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.82126413462775,
+        "sd": 0.014033677633528432,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.07707318428490412,
+        "sd": 0.006575100683811672,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.4972900354026482,
+        "sd": 0.07414030539066954,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.0739465494444758,
+        "sd": 0.01322068926440027,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.691734182147065,
+        "sd": 0.046217249304758866,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.3397930810184518,
+        "sd": 0.03519451475763835,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.4184323624819095,
+        "sd": 0.1685401650830956,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 36.41923136948923,
+        "sd": 0.48478281119152616,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 91.02236127679606,
+        "sd": 0.3286360447968558,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 94.9333802457415,
+        "sd": 0.0488183517859877,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 99.20252001417418,
+        "sd": 0.11432550906668945,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 3.178568999985927,
+        "sd": 0.3199758764148458,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 5.494503572901459,
+        "sd": 0.7720321357023809,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.0073465538646955,
+        "sd": 0.286135940560682,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.4072274596918197,
+        "sd": 0.0379392388713922,
+        "n": 3
+      },
+      "vq/ce": {
+        "mean": 1.288519551640465,
+        "sd": 0.005588885178116362,
+        "n": 3
+      },
+      "vq/far_mse": {
+        "mean": 0.45757562972250443,
+        "sd": 0.005933769762935652,
+        "n": 3
+      }
+    }
+  },
+  "H5": {
+    "seeds": {
+      "hrl_H5_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.73857355442759,
+        "crafter_score21": 93.51736002140453,
+        "episode_length": 550.160684790759,
+        "episode_return": 20.024340889273475,
+        "option/success_rate": 0.3723714778009787,
+        "option/timeout_rate": 0.33233896106525107,
+        "option/candidates_mean": 4.819072414549019,
+        "survival/low_drink_right_choice": 0.0500501917766177,
+        "survival/low_food_right_choice": 0.6658258083613499,
+        "survival/low_energy_right_choice": 0.05824273426371635,
+        "survival/low_health_right_choice": 0.778830312529159,
+        "survival/low_drink_decision_frac": 0.33605063199031715,
+        "survival/low_energy_decision_frac": 0.36291787853212243,
+        "achievements/collect_diamond": 35.667402452565156,
+        "achievements/make_iron_pickaxe": 89.2401571051114,
+        "achievements/make_iron_sword": 95.03015550825799,
+        "achievements/defeat_zombie": 99.1741560727122,
+        "achievements/eat_plant": 4.064342444424334,
+        "codes/near_perplexity": 6.711286493616238,
+        "codes/far_perplexity": 5.64599468615932,
+        "sel/entropy": 0.47519688691411704,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H5_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.63296569044856,
+        "crafter_score21": 93.66439734445679,
+        "episode_length": 549.8152191813437,
+        "episode_return": 20.0461119956351,
+        "option/success_rate": 0.3226871606461897,
+        "option/timeout_rate": 0.3704259351686901,
+        "option/candidates_mean": 4.834672732034155,
+        "survival/low_drink_right_choice": 0.07516186337408229,
+        "survival/low_food_right_choice": 0.6157663255607192,
+        "survival/low_energy_right_choice": 0.06353289780072623,
+        "survival/low_health_right_choice": 0.7824947139939668,
+        "survival/low_drink_decision_frac": 0.35054510663598265,
+        "survival/low_energy_decision_frac": 0.43973884380735795,
+        "achievements/collect_diamond": 36.03597247264802,
+        "achievements/make_iron_pickaxe": 90.86943543346676,
+        "achievements/make_iron_sword": 94.77118757257581,
+        "achievements/defeat_zombie": 99.22806909871632,
+        "achievements/eat_plant": 3.7831159137773094,
+        "codes/near_perplexity": 5.4980125990020055,
+        "codes/far_perplexity": 5.0579496994065565,
+        "sel/entropy": 0.6005943179130554,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H5_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 81.18842367002215,
+        "crafter_score21": 93.77531755856153,
+        "episode_length": 528.844779018699,
+        "episode_return": 20.06169708603797,
+        "option/success_rate": 0.28656252179478053,
+        "option/timeout_rate": 0.39095297979882443,
+        "option/candidates_mean": 4.808826676304801,
+        "survival/low_drink_right_choice": 0.05772584420121805,
+        "survival/low_food_right_choice": 0.48782980672871024,
+        "survival/low_energy_right_choice": 0.06328726871353804,
+        "survival/low_health_right_choice": 0.6731181944248557,
+        "survival/low_drink_decision_frac": 0.35957598604288066,
+        "survival/low_energy_decision_frac": 0.5097492605834381,
+        "achievements/collect_diamond": 36.20021629031509,
+        "achievements/make_iron_pickaxe": 90.89599518765583,
+        "achievements/make_iron_sword": 95.24127737949566,
+        "achievements/defeat_zombie": 99.34783163283655,
+        "achievements/eat_plant": 3.137497602533798,
+        "codes/near_perplexity": 6.158020313597885,
+        "codes/far_perplexity": 5.799340600084796,
+        "sel/entropy": 0.46834751026970994,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 81.51998763829943,
+        "sd": 0.23838240151542014,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 93.65235830814095,
+        "sd": 0.10565423651574195,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 542.9402276636005,
+        "sd": 9.967985118956747,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 20.044049990315514,
+        "sd": 0.015320144878131811,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.327207053413983,
+        "sd": 0.03517685134377128,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.3645726253442552,
+        "sd": 0.024284380782038234,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.820857274295992,
+        "sd": 0.010626819606652198,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.06097929978397268,
+        "sd": 0.010506751560352209,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.5898073135502598,
+        "sd": 0.07494907994863821,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.06168763359266021,
+        "sd": 0.002437974836079677,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.7448144069826604,
+        "sd": 0.050718945381216726,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.34872390822306015,
+        "sd": 0.009690137376702154,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.43746866097430614,
+        "sd": 0.05996515091476863,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 35.96786373850943,
+        "sd": 0.2227880101111442,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 90.33519590874467,
+        "sd": 0.7743852793162586,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 95.01420682010983,
+        "sd": 0.19224442277600648,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 99.25001893475502,
+        "sd": 0.07258166215935077,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 3.6616519869118136,
+        "sd": 0.3880081222362601,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 6.122439802072043,
+        "sd": 0.49595555273863495,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.501094995216891,
+        "sd": 0.31954348397730525,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.5147129050322942,
+        "sd": 0.060791673217643206,
+        "n": 3
+      }
+    }
+  },
+  "H4P": {
+    "seeds": {
+      "hrl_H4P_s0": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 78.44092143983787,
+        "crafter_score21": 90.48658794135115,
+        "episode_length": 482.9018690049567,
+        "episode_return": 19.573939838426828,
+        "option/success_rate": 0.5881685986148402,
+        "option/timeout_rate": 0.15258802570011679,
+        "option/candidates_mean": 4.099962533098711,
+        "survival/low_drink_right_choice": 0.08388219530699625,
+        "survival/low_food_right_choice": 0.6370313190250805,
+        "survival/low_energy_right_choice": 0.004339732529741874,
+        "survival/low_health_right_choice": 0.6087246226239821,
+        "survival/low_drink_decision_frac": 0.3820494209584585,
+        "survival/low_energy_decision_frac": 0.18507443728995376,
+        "achievements/collect_diamond": 26.55018044806652,
+        "achievements/make_iron_pickaxe": 71.77702342142956,
+        "achievements/make_iron_sword": 90.7113313538056,
+        "achievements/defeat_zombie": 97.11583924487482,
+        "achievements/eat_plant": 3.106748718391006,
+        "codes/near_perplexity": 6.267892159204898,
+        "codes/far_perplexity": 5.702571805915795,
+        "sel/entropy": 0.4539716405527932,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H4P_s1": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 78.33419475873676,
+        "crafter_score21": 90.63230316969013,
+        "episode_length": 472.89710912865576,
+        "episode_return": 19.58561646767185,
+        "option/success_rate": 0.6095319774387242,
+        "option/timeout_rate": 0.13188010136119654,
+        "option/candidates_mean": 4.072050695279949,
+        "survival/low_drink_right_choice": 0.08063161016735694,
+        "survival/low_food_right_choice": 0.6473263344408202,
+        "survival/low_energy_right_choice": 0.002679972800873557,
+        "survival/low_health_right_choice": 0.5993071298336234,
+        "survival/low_drink_decision_frac": 0.40602528964293105,
+        "survival/low_energy_decision_frac": 0.16522156023321516,
+        "achievements/collect_diamond": 27.204745437496022,
+        "achievements/make_iron_pickaxe": 72.51435151409738,
+        "achievements/make_iron_sword": 90.54774380284182,
+        "achievements/defeat_zombie": 97.0247677762648,
+        "achievements/eat_plant": 2.8587921319641794,
+        "codes/near_perplexity": 4.551712154082944,
+        "codes/far_perplexity": 4.868961983176142,
+        "sel/entropy": 0.4425578934805734,
+        "vq/ce": null,
+        "vq/far_mse": null
+      },
+      "hrl_H4P_s2": {
+        "env_steps": 99614720.0,
+        "crafter_score22": 77.59217736132815,
+        "crafter_score21": 90.45066336111846,
+        "episode_length": 450.0811827145224,
+        "episode_return": 19.546975135724317,
+        "option/success_rate": 0.6486121122606174,
+        "option/timeout_rate": 0.10315880466416823,
+        "option/candidates_mean": 4.0564721754418365,
+        "survival/low_drink_right_choice": 0.08778112237800677,
+        "survival/low_food_right_choice": 0.46826533043539625,
+        "survival/low_energy_right_choice": 0.0023034719396757587,
+        "survival/low_health_right_choice": 0.3921871150124928,
+        "survival/low_drink_decision_frac": 0.43398065182965634,
+        "survival/low_energy_decision_frac": 0.17240438016961365,
+        "achievements/collect_diamond": 27.06782475057808,
+        "achievements/make_iron_pickaxe": 71.18765980130092,
+        "achievements/make_iron_sword": 90.31075380075512,
+        "achievements/defeat_zombie": 96.85948175876813,
+        "achievements/eat_plant": 2.2678559267198,
+        "codes/near_perplexity": 5.701001409660877,
+        "codes/far_perplexity": 5.432641032706468,
+        "sel/entropy": 0.4421879998275212,
+        "vq/ce": null,
+        "vq/far_mse": null
+      }
+    },
+    "mean": {
+      "crafter_score22": {
+        "mean": 78.12243118663424,
+        "sd": 0.377469191284562,
+        "n": 3
+      },
+      "crafter_score21": {
+        "mean": 90.52318482405325,
+        "sd": 0.07853981530460424,
+        "n": 3
+      },
+      "episode_length": {
+        "mean": 468.62672028271163,
+        "sd": 13.735028887615506,
+        "n": 3
+      },
+      "episode_return": {
+        "mean": 19.568843813940997,
+        "sd": 0.016181578679474066,
+        "n": 3
+      },
+      "option/success_rate": {
+        "mean": 0.6154375627713939,
+        "sd": 0.025026806149312495,
+        "n": 3
+      },
+      "option/timeout_rate": {
+        "mean": 0.12920897724182717,
+        "sd": 0.020267595665675663,
+        "n": 3
+      },
+      "option/candidates_mean": {
+        "mean": 4.076161801273499,
+        "sd": 0.0179912700431507,
+        "n": 3
+      },
+      "survival/low_drink_right_choice": {
+        "mean": 0.08409830928411999,
+        "sd": 0.0029227738139067966,
+        "n": 3
+      },
+      "survival/low_food_right_choice": {
+        "mean": 0.5842076613004323,
+        "sd": 0.08209126993948342,
+        "n": 3
+      },
+      "survival/low_energy_right_choice": {
+        "mean": 0.0031077257567637302,
+        "sd": 0.000884616203453485,
+        "n": 3
+      },
+      "survival/low_health_right_choice": {
+        "mean": 0.5334062891566994,
+        "sd": 0.09993102171695879,
+        "n": 3
+      },
+      "survival/low_drink_decision_frac": {
+        "mean": 0.40735178747701534,
+        "sd": 0.02122157522157243,
+        "n": 3
+      },
+      "survival/low_energy_decision_frac": {
+        "mean": 0.1742334592309275,
+        "sd": 0.008207449035963089,
+        "n": 3
+      },
+      "achievements/collect_diamond": {
+        "mean": 26.94091687871354,
+        "sd": 0.281890093597488,
+        "n": 3
+      },
+      "achievements/make_iron_pickaxe": {
+        "mean": 71.82634491227596,
+        "sd": 0.5427413025835819,
+        "n": 3
+      },
+      "achievements/make_iron_sword": {
+        "mean": 90.5232763191342,
+        "sd": 0.1644477370295613,
+        "n": 3
+      },
+      "achievements/defeat_zombie": {
+        "mean": 97.00002959330259,
+        "sd": 0.10610929410420797,
+        "n": 3
+      },
+      "achievements/eat_plant": {
+        "mean": 2.744465592358328,
+        "sd": 0.3518884266574312,
+        "n": 3
+      },
+      "codes/near_perplexity": {
+        "mean": 5.50686857431624,
+        "sd": 0.7139487006848174,
+        "n": 3
+      },
+      "codes/far_perplexity": {
+        "mean": 5.334724940599468,
+        "sd": 0.34729142897777643,
+        "n": 3
+      },
+      "sel/entropy": {
+        "mean": 0.4462391779536293,
+        "sd": 0.005469761647106992,
+        "n": 3
+      }
+    }
+  }
+}
