@@ -24,6 +24,8 @@ hypergraph → HRL(3단계) 실험의 맥락, 결정, 결과, 남은 일을 담�
 
 ## 1. 환경
 
+- 새 서버/컨테이너 구성은 `setup_env/SETUP.md` (정확한 패키지 버전 `setup_env/requirements-lock.txt`).
+
 - Python: `/root/miniconda3/envs/craftax/bin/python` (이전 서버). 새 서버에서는 경로가 다를 수 있음 →
   스크립트는 `PYTHON` 환경변수로 덮어쓸 수 있다 (`scripts/hyper_hrl_queue.sh`).
 - `python -m craftax....` 형태로 repo 루트에서 실행 (스크립트 파일을 직접 실행할 땐 `PYTHONPATH=$PWD`).
